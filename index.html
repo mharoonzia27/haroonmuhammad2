@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Haroon — Data Analyst | Educator | AI &amp; Data Science Enthusiast</title>
+    <meta
+      name="description"
+      content="Portfolio of Muhammad Haroon — bridging Education, Data Science & Artificial Intelligence. Computer Science graduate with over six years of teaching experience, academic coordination, and focus on data analytics and AI."
+    />
+    <meta
+      name="keywords"
+      content="Muhammad Haroon, Data Analyst, Educator, AI Enthusiast, Data Science, Computer Science, Google Data Analytics, IBM Data Science, NLP, Educational Leadership"
+    />
+    <meta name="author" content="Muhammad Haroon" />
+    <meta name="theme-color" content="#071426" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Muhammad Haroon — Data Analyst | Educator | AI & Data Science Enthusiast" />
+    <meta
+      property="og:description"
+      content="Bridging Education, Data Science & Artificial Intelligence. Explore profile, education, certifications, experience, skills, and projects."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Muhammad Haroon — Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Bridging Education, Data Science & Artificial Intelligence."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (verified facts only) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Muhammad Haroon",
+        "jobTitle": "Data Analyst | Educator | AI & Data Science Enthusiast",
+        "description": "An educator and technology enthusiast combining academic leadership, data analytics, and artificial intelligence.",
+        "knowsAbout": [
+          "Data Analysis",
+          "Data Science",
+          "Artificial Intelligence",
+          "Natural Language Processing",
+          "Machine Learning",
+          "Academic Coordination",
+          "Education"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash on load -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('mh-portfolio-theme');
+          var isLight = stored === 'light';
+          document.documentElement.classList.toggle('dark', !isLight);
+          document.documentElement.classList.toggle('light', isLight);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-navy-primary text-ink-main antialiased selection:bg-brand-blue/30 selection:text-ink-main">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
